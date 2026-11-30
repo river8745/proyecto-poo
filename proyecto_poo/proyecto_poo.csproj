@@ -13,4 +13,10 @@
     <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="cambian el nombre1\" />
+    <Folder Include="cambian el nombre2\" />
+    <Folder Include="cambian el nombre3\" />
+  </ItemGroup>
+
 </Project>
