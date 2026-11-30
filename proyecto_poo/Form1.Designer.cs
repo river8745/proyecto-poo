@@ -54,7 +54,7 @@
             // mantenimientoToolStripMenuItem1
             // 
             mantenimientoToolStripMenuItem1.Name = "mantenimientoToolStripMenuItem1";
-            mantenimientoToolStripMenuItem1.Size = new Size(224, 26);
+            mantenimientoToolStripMenuItem1.Size = new Size(193, 26);
             mantenimientoToolStripMenuItem1.Text = "Mantenimiento";
             mantenimientoToolStripMenuItem1.Click += mantenimientoToolStripMenuItem1_Click;
             // 
@@ -64,6 +64,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
             Controls.Add(menuStrip1);
+            IsMdiContainer = true;
             MainMenuStrip = menuStrip1;
             Name = "Form1";
             Text = "Proyecto";

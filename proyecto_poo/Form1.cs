@@ -14,7 +14,9 @@ namespace proyecto_poo
 
         private void mantenimientoToolStripMenuItem1_Click(object sender, EventArgs e)
         {
-
+            Vista.Agregar forma = new Vista.Agregar();
+            forma.MdiParent = this;
+            forma.Show();
         }
     }
 }

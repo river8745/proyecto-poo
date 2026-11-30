@@ -6,7 +6,7 @@ using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
 
-namespace proyecto_poo
+namespace proyecto_poo.Vista
 {
     public partial class Agregar : Form
     {
