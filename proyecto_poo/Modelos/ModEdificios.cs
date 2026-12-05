@@ -2,11 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace proyecto_poo.Clases
+namespace proyecto_poo.Modelos
 {
-    public class Modelo
+    public class ModEdificios
     {
-
-
     }
 }
