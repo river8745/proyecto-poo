@@ -9,7 +9,6 @@ namespace proyecto_poo.Modelos
         void add(ModTareas modtareas);
         void edit(ModTareas modtareas);
         void delete(int idTareas);
-
         IEnumerable<ModTareas> GetAll();
         IEnumerable<ModTareas> GetById();
 
