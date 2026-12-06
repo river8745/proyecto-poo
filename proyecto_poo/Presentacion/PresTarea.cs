@@ -15,6 +15,7 @@ namespace proyecto_poo.Presentacion
         private BindingSource tareasbindingSource;
         private IEnumerable<ModTareas> tareasList;
 
+
         public PresTarea(ITaresView vista, ITareas modelo)
         {
             this.tareasbindingSource = new BindingSource();
