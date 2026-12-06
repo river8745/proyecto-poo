@@ -3,7 +3,9 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.Linq;
 using System.Text;
+using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace proyecto_poo.Vista
@@ -13,7 +15,18 @@ namespace proyecto_poo.Vista
         public MostrarTarea()
         {
             InitializeComponent();
+            AssociateAndRaiseViewEvents();
+            tabControl1.TabPages.Remove(tabPage2);
+            btnClose.Click += delegate { this.Close(); };
         }
+
+        private void AssociateAndRaiseViewEvents()
+        {
+            btnSearch.Click += delegate
+            {
+                SearchEvent?.Invoke(this, EventArgs.Empty);
+            };
+        } 
 
         private bool _isEdit;
         private bool _isSuccessful;
