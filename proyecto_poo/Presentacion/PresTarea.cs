@@ -39,9 +39,9 @@ namespace proyecto_poo.Presentacion
         }
         private void SearchTareas(object? sender, EventArgs e)
         {
-            bool emptyValue = string.IsNullOrWhiteSpace(this.vista.SearchValue);
+            bool emptyValue = string.IsNullOrWhiteSpace(this.vista.searchValue);
             if (emptyValue == false)
-                tareasList = modelo.GetByValue(this.vista.SearchValue);
+                tareasList = modelo.GetByValue(this.vista.searchValue);
             else
                 tareasList = modelo.GetAll();
             tareasbindingSource.DataSource = tareasList;
