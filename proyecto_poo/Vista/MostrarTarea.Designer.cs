@@ -35,7 +35,7 @@
             tabPage2 = new TabPage();
             dataGridView1 = new DataGridView();
             label2 = new Label();
-            textBox1 = new TextBox();
+            txtSearch = new TextBox();
             button1 = new Button();
             button2 = new Button();
             button3 = new Button();
@@ -44,13 +44,13 @@
             button6 = new Button();
             label3 = new Label();
             label4 = new Label();
-            textBox2 = new TextBox();
-            textBox3 = new TextBox();
-            textBox4 = new TextBox();
-            textBox5 = new TextBox();
-            textBox6 = new TextBox();
-            textBox7 = new TextBox();
-            textBox8 = new TextBox();
+            txtIdTareas = new TextBox();
+            txtIdEdificio = new TextBox();
+            txtIdPersonal = new TextBox();
+            txtTarea = new TextBox();
+            txtDetalle = new TextBox();
+            cmbPrioridad = new ComboBox();
+            dtpFecha = new DateTimePicker();
             label5 = new Label();
             label6 = new Label();
             label7 = new Label();
@@ -101,7 +101,7 @@
             tabPage1.Controls.Add(button3);
             tabPage1.Controls.Add(button2);
             tabPage1.Controls.Add(button1);
-            tabPage1.Controls.Add(textBox1);
+            tabPage1.Controls.Add(txtSearch);
             tabPage1.Controls.Add(label2);
             tabPage1.Controls.Add(dataGridView1);
             tabPage1.Location = new Point(4, 29);
@@ -119,13 +119,13 @@
             tabPage2.Controls.Add(label7);
             tabPage2.Controls.Add(label6);
             tabPage2.Controls.Add(label5);
-            tabPage2.Controls.Add(textBox8);
-            tabPage2.Controls.Add(textBox7);
-            tabPage2.Controls.Add(textBox6);
-            tabPage2.Controls.Add(textBox5);
-            tabPage2.Controls.Add(textBox4);
-            tabPage2.Controls.Add(textBox3);
-            tabPage2.Controls.Add(textBox2);
+            tabPage2.Controls.Add(dtpFecha);
+            tabPage2.Controls.Add(cmbPrioridad);
+            tabPage2.Controls.Add(txtDetalle);
+            tabPage2.Controls.Add(txtTarea);
+            tabPage2.Controls.Add(txtIdPersonal);
+            tabPage2.Controls.Add(txtIdEdificio);
+            tabPage2.Controls.Add(txtIdTareas);
             tabPage2.Controls.Add(label4);
             tabPage2.Controls.Add(label3);
             tabPage2.Controls.Add(button6);
@@ -156,12 +156,12 @@
             label2.TabIndex = 1;
             label2.Text = "Buscar";
             // 
-            // textBox1
+            // txtSearch
             // 
-            textBox1.Location = new Point(82, 22);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(474, 27);
-            textBox1.TabIndex = 2;
+            txtSearch.Location = new Point(82, 22);
+            txtSearch.Name = "txtSearch";
+            txtSearch.Size = new Size(474, 27);
+            txtSearch.TabIndex = 2;
             // 
             // button1
             // 
@@ -201,20 +201,20 @@
             // 
             // button5
             // 
-            button5.Location = new Point(147, 291);
+            button5.Location = new Point(408, 291);
             button5.Name = "button5";
-            button5.Size = new Size(94, 29);
+            button5.Size = new Size(138, 29);
             button5.TabIndex = 0;
-            button5.Text = "button5";
+            button5.Text = "Guardar";
             button5.UseVisualStyleBackColor = true;
             // 
             // button6
             // 
-            button6.Location = new Point(339, 291);
+            button6.Location = new Point(591, 291);
             button6.Name = "button6";
-            button6.Size = new Size(94, 29);
+            button6.Size = new Size(138, 29);
             button6.TabIndex = 1;
-            button6.Text = "button6";
+            button6.Text = "Cancelar";
             button6.UseVisualStyleBackColor = true;
             // 
             // label3
@@ -231,67 +231,69 @@
             label4.AutoSize = true;
             label4.Location = new Point(45, 81);
             label4.Name = "label4";
-            label4.Size = new Size(50, 20);
+            label4.Size = new Size(76, 20);
             label4.TabIndex = 3;
-            label4.Text = "label4";
+            label4.Text = "Id Edificio";
             // 
-            // textBox2
+            // txtIdTareas
             // 
-            textBox2.Location = new Point(116, 25);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(125, 27);
-            textBox2.TabIndex = 4;
+            txtIdTareas.Location = new Point(116, 25);
+            txtIdTareas.Name = "txtIdTareas";
+            txtIdTareas.Size = new Size(125, 27);
+            txtIdTareas.TabIndex = 4;
             // 
-            // textBox3
+            // txtIdEdificio
             // 
-            textBox3.Location = new Point(116, 78);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(125, 27);
-            textBox3.TabIndex = 5;
+            txtIdEdificio.Location = new Point(116, 78);
+            txtIdEdificio.Name = "txtIdEdificio";
+            txtIdEdificio.Size = new Size(125, 27);
+            txtIdEdificio.TabIndex = 5;
             // 
-            // textBox4
+            // txtIdPersonal
             // 
-            textBox4.Location = new Point(116, 132);
-            textBox4.Name = "textBox4";
-            textBox4.Size = new Size(125, 27);
-            textBox4.TabIndex = 6;
+            txtIdPersonal.Location = new Point(116, 132);
+            txtIdPersonal.Name = "txtIdPersonal";
+            txtIdPersonal.Size = new Size(125, 27);
+            txtIdPersonal.TabIndex = 6;
             // 
-            // textBox5
+            // txtTarea
             // 
-            textBox5.Location = new Point(116, 185);
-            textBox5.Name = "textBox5";
-            textBox5.Size = new Size(125, 27);
-            textBox5.TabIndex = 7;
+            txtTarea.Location = new Point(116, 185);
+            txtTarea.Name = "txtTarea";
+            txtTarea.Size = new Size(125, 27);
+            txtTarea.TabIndex = 7;
             // 
-            // textBox6
+            // txtDetalle
             // 
-            textBox6.Location = new Point(408, 22);
-            textBox6.Name = "textBox6";
-            textBox6.Size = new Size(125, 27);
-            textBox6.TabIndex = 8;
+            txtDetalle.Location = new Point(408, 22);
+            txtDetalle.Name = "txtDetalle";
+            txtDetalle.Size = new Size(125, 27);
+            txtDetalle.TabIndex = 8;
             // 
-            // textBox7
+            // cmbPrioridad
             // 
-            textBox7.Location = new Point(408, 74);
-            textBox7.Name = "textBox7";
-            textBox7.Size = new Size(125, 27);
-            textBox7.TabIndex = 9;
+            cmbPrioridad.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbPrioridad.Location = new Point(408, 74);
+            cmbPrioridad.Name = "cmbPrioridad";
+            cmbPrioridad.Size = new Size(125, 28);
+            cmbPrioridad.TabIndex = 9;
+            cmbPrioridad.Items.AddRange(new object[] { "Alta", "Media", "Baja" });
             // 
-            // textBox8
+            // dtpFecha
             // 
-            textBox8.Location = new Point(408, 132);
-            textBox8.Name = "textBox8";
-            textBox8.Size = new Size(125, 27);
-            textBox8.TabIndex = 10;
+            dtpFecha.Location = new Point(408, 132);
+            dtpFecha.Name = "dtpFecha";
+            dtpFecha.Size = new Size(125, 27);
+            dtpFecha.TabIndex = 10;
             // 
             // label5
             // 
             label5.AutoSize = true;
             label5.Location = new Point(45, 135);
             label5.Name = "label5";
-            label5.Size = new Size(50, 20);
+            label5.Size = new Size(81, 20);
             label5.TabIndex = 11;
-            label5.Text = "label5";
+            label5.Text = "Id Personal";
             // 
             // label6
             // 
@@ -300,34 +302,34 @@
             label6.Name = "label6";
             label6.Size = new Size(50, 20);
             label6.TabIndex = 12;
-            label6.Text = "label6";
+            label6.Text = "Tareas";
             // 
             // label7
             // 
             label7.AutoSize = true;
             label7.Location = new Point(339, 29);
             label7.Name = "label7";
-            label7.Size = new Size(50, 20);
+            label7.Size = new Size(63, 20);
             label7.TabIndex = 13;
-            label7.Text = "label7";
+            label7.Text = "Detalles";
             // 
             // label8
             // 
             label8.AutoSize = true;
             label8.Location = new Point(339, 77);
             label8.Name = "label8";
-            label8.Size = new Size(50, 20);
+            label8.Size = new Size(70, 20);
             label8.TabIndex = 14;
-            label8.Text = "label8";
+            label8.Text = "Prioridad";
             // 
             // label9
             // 
             label9.AutoSize = true;
             label9.Location = new Point(339, 135);
             label9.Name = "label9";
-            label9.Size = new Size(50, 20);
+            label9.Size = new Size(47, 20);
             label9.TabIndex = 15;
-            label9.Text = "label9";
+            label9.Text = "Fecha";
             // 
             // MostrarTarea
             // 
@@ -359,7 +361,7 @@
         private Button button3;
         private Button button2;
         private Button button1;
-        private TextBox textBox1;
+        private TextBox txtSearch;
         private Label label2;
         private DataGridView dataGridView1;
         private TabPage tabPage2;
@@ -372,12 +374,12 @@
         private Label label7;
         private Label label6;
         private Label label5;
-        private TextBox textBox8;
-        private TextBox textBox7;
-        private TextBox textBox6;
-        private TextBox textBox5;
-        private TextBox textBox4;
-        private TextBox textBox3;
-        private TextBox textBox2;
+        private DateTimePicker dtpFecha;
+        private ComboBox cmbPrioridad;
+        private TextBox txtDetalle;
+        private TextBox txtTarea;
+        private TextBox txtIdPersonal;
+        private TextBox txtIdEdificio;
+        private TextBox txtIdTareas;
     }
 }

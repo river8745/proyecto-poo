@@ -1,3 +1,5 @@
+using proyecto_poo.Vista;
+
 namespace proyecto_poo
 {
     internal static class Program
@@ -11,7 +13,7 @@ namespace proyecto_poo
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new Fromas.Frmmain());
+            Application.Run(new MostrarTarea());
         }
     }
 }
