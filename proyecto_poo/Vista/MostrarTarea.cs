@@ -99,6 +99,8 @@ namespace proyecto_poo.Vista
             set { _message = value; }
         }
 
+
+
         public event EventHandler SearchEvent;
         public event EventHandler AddNewEvent;
         public event EventHandler EditEvent;
