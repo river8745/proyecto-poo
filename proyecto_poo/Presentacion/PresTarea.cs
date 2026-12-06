@@ -27,6 +27,24 @@ namespace proyecto_poo.Presentacion
             this.vista.DeleteEvent += DeleteSelectedTareas;
             this.vista.SaveEvent += SaveTareas;
             this.vista.CancelEvent += CancelAction;
+            this.vista.SetTareasListBindingSource(tareasbindingSource);
+            LoadAllTareasList();
+            this.vista.Show();
+        }
+
+        private void LoadAllTareasList()
+        {
+            tareasList = modelo.GetAll();
+            tareasbindingSource.DataSource = tareasList;
+        }
+        private void SearchTareas(object? sender, EventArgs e)
+        {
+            bool emptyValue = string.IsNullOrWhiteSpace(this.vista.SearchValue);
+            if (emptyValue == false)
+                tareasList = modelo.GetByValue(this.vista.SearchValue);
+            else
+                tareasList = modelo.GetAll();
+            tareasbindingSource.DataSource = tareasList;
 
         }
 
@@ -55,9 +73,6 @@ namespace proyecto_poo.Presentacion
             throw new NotImplementedException();
         }
 
-        private void SearchTareas(object? sender, EventArgs e)
-        {
-            throw new NotImplementedException();
-        }
+      
     }
 }
